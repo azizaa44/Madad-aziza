@@ -61,7 +61,7 @@ batch and streaming results.
 
 ## How to Run
 
-1. Open notebooks/Madad.ipynb in Google Colab.
+1. Open notebooks/aziza_Madad.ipynb in Google Colab.
 2. Select a CPU runtime.
 3. Run the Setup section.
 4. Run Day 1, Day 2, and Day 3 in order.
@@ -70,7 +70,7 @@ batch and streaming results.
 
 ## Project Notebook and Evidence
 
-[Madad Notebook](notebooks/Madad.ipynb)
+[Madad Notebook](notebooks/aziza_Madad.ipynb)
 
 The notebook includes implementation code, validation
 results, the Gold recovery test, and reconciliation results.
