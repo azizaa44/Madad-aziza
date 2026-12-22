@@ -23,7 +23,14 @@ JSONL Files → Bronze → Silver → Gold
 - Gold: Provides reliable point-in-time order snapshots.
 - Quarantine: Stores rejected records and rejection reasons.
 - Replay Audit: Tracks duplicate event arrivals.
-
+```mermaid
+flowchart TD
+    A[JSONL Files] --> B[Bronze]
+    B --> C[Silver]
+    C --> D[Gold]
+    C --> E[Quarantine]
+    C --> F[Replay Audit]
+```
 ## Technologies
 
 - Google Colab
@@ -32,7 +39,16 @@ JSONL Files → Bronze → Silver → Gold
 - Delta Lake
 - Spark Structured Streaming
 - GitHub
+## Key Features
 
+- Medallion Architecture
+- Data Quality Validation
+- Event Deduplication
+- Late-Arriving Data Handling
+- Batch and Stream Processing
+- Point-in-Time Snapshots
+- Data Reconciliation
+- Data Recovery and Auditing
 ## Project Phases
 
 ### Day 1: Data Ingestion
@@ -60,7 +76,7 @@ batch and streaming results.
 | Bulk and single extraction match | Pass |
 
 ## How to Run
-
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/azizaa44/Madad-aziza/blob/main/notebooks/aziza_Madad.ipynb)
 1. Open notebooks/aziza_Madad.ipynb in Google Colab.
 2. Select a CPU runtime.
 3. Run the Setup section.
