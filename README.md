@@ -24,12 +24,14 @@ JSONL Files → Bronze → Silver → Gold
 - Quarantine: Stores rejected records and rejection reasons.
 - Replay Audit: Tracks duplicate event arrivals.
 ```mermaid
-flowchart TD
-    A[JSONL Files] --> B[Bronze]
-    B --> C[Silver]
-    C --> D[Gold]
-    C --> E[Quarantine]
-    C --> F[Replay Audit]
+flowchart LR
+    A["Raw JSONL Files"] --> B["Bronze"]
+    B --> C["Silver"]
+    C --> D["Gold"]
+
+    style B fill:#E8C39E,stroke:#A66B32,color:#000
+    style C fill:#E2E8EB,stroke:#64748B,color:#000
+    style D fill:#FCE49A,stroke:#CA8A04,color:#000
 ```
 ## Technologies
 
