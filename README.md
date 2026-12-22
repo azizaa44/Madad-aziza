@@ -84,3 +84,9 @@ real-time performance, or operational costs.
 ## Reference
 
 [Madad Workshop – Modern Data Engineering](https://github.com/almiyead-rgb/madad-ae306-data-engineering-labs)
+## Training Program
+
+This project was completed as part of the Modern Data
+Engineering Workshop at SDAIA Academy.
+
+[SDAIA Academy GitHub](https://github.com/SDAIAAcademy)
